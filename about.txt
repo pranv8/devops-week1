@@ -1,1 +1,2 @@
+This repository is created as part of DevOps Week 1 assignment.
 I'm Pranav, currently final year engineering student at Vimal jyothi engineering college.
