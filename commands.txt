@@ -1,0 +1,20 @@
+pwd – shows current directory path
+ls – lists files and directories
+cd – changes directory
+mkdir – creates a new directory
+rmdir – deletes empty directory
+touch – creates empty file
+cat – displays file content
+nano – text editor
+vim – advanced text editor
+cp – copies files or directories
+mv – moves or renames files
+rm – deletes files or directories
+chmod – changes file permissions
+chown – changes file owner
+whoami – shows current user
+uname – shows system information
+ps – shows running processes
+top – real-time process monitor
+df – shows disk usage
+du – shows directory size
